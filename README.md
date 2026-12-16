@@ -7,6 +7,5 @@ Hoje sou residente em verificação digital no programa CI Expert / Softex — P
 **Verificação:** SystemVerilog · UVM · SVA · Synopsys VCS · Verdi · TCL
 **IA e dados:** Python · PyTorch · spaCy · LLMs · Selenium · SQL
 
-Também ensino inglês, o que explica alguns dos projetos por aqui.
 
 📍 Campina Grande, Paraíba · [LinkedIn](https://www.linkedin.com/in/alessandro-lucas-al2k)
